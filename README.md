@@ -5,6 +5,7 @@ Sitio web educativo con la secuencia didáctica de la asignatura **Diseño y Des
 Proyecto desarrollado como producto del **Diplomado en Docencia Universitaria** (actividad: *Diseño de escenario innovador*).
 
 🔗 **Demo:** _agrega aquí la URL de Vercel_
+📦 **Repositorio:** [github.com/PyDaDev/gamedev-usco](https://github.com/PyDaDev/gamedev-usco)
 
 ---
 
@@ -15,13 +16,17 @@ La propuesta busca resolver un vacío en la formación: los estudiantes aprenden
 El sitio presenta:
 
 - **Presentación:** visión general, los 6 pasos de la innovación educativa, resultados de aprendizaje y resumen de la secuencia.
-- **Inicio:** actividades para captar la atención y activar saberes previos (semanas 1 y 2).
+- **Inicio:** actividades para captar la atención y activar saberes previos (semanas 1 y 2), con un **minijuego jugable** para desmontar con el marco MDA.
 - **Desarrollo:** cinco módulos prácticos con sprints, clase invertida y pair programming (semanas 3 a 12).
 - **Cierre:** publicación, Demo Day, post-mortem y rúbrica de evaluación (semanas 13 a 16).
 - **Recursos:** biblioteca de enlaces sobre motores, diseño, programación, arte, publicación y accesibilidad, con buscador.
 
 ## ✨ Características
 
+- 🕹️ **Runner del Debugger:** minijuego en Canvas (sin librerías) en el que se salta sobre bugs y se recolectan monedas.
+  - Controles: `Espacio` o `↑` para saltar, `P` para pausar, toque en pantalla o botón en el celular.
+  - **Modo relajado** (más lento) como ejemplo concreto de accesibilidad.
+  - Pausa automática al cambiar de pestaña y récord guardado en el navegador.
 - Ilustraciones **pixel art en SVG** creadas en código: ligeras, escalables y sin dependencias externas.
 - **Accesibilidad** (WCAG):
   - Enlace para saltar al contenido.
@@ -40,6 +45,7 @@ El sitio presenta:
 | --- | --- |
 | [React 18](https://react.dev) | Interfaz de usuario |
 | [Vite 5](https://vitejs.dev) | Servidor de desarrollo y build |
+| Canvas API | Minijuego |
 | CSS puro | Estilos, temas y responsividad |
 | [Vercel](https://vercel.com) | Despliegue |
 
@@ -49,7 +55,7 @@ Requisitos: [Node.js](https://nodejs.org) 18 o superior.
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/TU-USUARIO/gamedev-usco.git
+git clone https://github.com/PyDaDev/gamedev-usco.git
 cd gamedev-usco
 
 # 2. Instalar dependencias
@@ -81,9 +87,11 @@ gamedev-usco/
     ├── App.jsx                 # Rutas y estructura general
     ├── main.jsx                # Punto de entrada
     ├── styles.css              # Estilos, temas y responsividad
+    ├── game.css                # Estilos del minijuego
     ├── components/
     │   ├── Art.jsx             # Ilustraciones SVG
-    │   └── Layout.jsx          # Cabecera, pie y barra de accesibilidad
+    │   ├── Layout.jsx          # Cabecera, pie y barra de accesibilidad
+    │   └── RunnerGame.jsx      # Minijuego Runner del Debugger
     ├── data/
     │   └── content.js          # Todo el contenido del sitio
     ├── hooks/
@@ -104,7 +112,7 @@ Casi todo el texto está en [`src/data/content.js`](src/data/content.js):
 - `rubric`: criterios y pesos de evaluación.
 - `resources`: enlaces de la página de recursos.
 
-Para cambiar los colores, edita las variables CSS al inicio de `src/styles.css`.
+Para cambiar los colores, edita las variables CSS al inicio de `src/styles.css`. Para ajustar la dificultad del minijuego, modifica las constantes al inicio de `src/components/RunnerGame.jsx`.
 
 ## ☁️ Despliegue en Vercel
 
@@ -123,7 +131,8 @@ Cada `git push` a la rama `main` genera un nuevo despliegue.
 
 ## 👤 Autor
 
-**Tu nombre** · [GitHub](https://github.com/TU-USUARIO)
+**Daniel Ricardo Oyola Alvarez**
+Ingeniero de Software · [GitHub: @PyDaDev](https://github.com/PyDaDev)
 
 ## 📄 Licencia
 

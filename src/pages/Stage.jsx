@@ -1,4 +1,5 @@
 import { StageArt } from "../components/Art.jsx";
+import RunnerGame from "../components/RunnerGame.jsx";
 import { rubric, stageOrder, stages } from "../data/content.js";
 
 function Rubric() {
@@ -73,6 +74,17 @@ export default function Stage({ stageKey }) {
           <StageArt kind={stageKey} />
         </div>
       </section>
+
+      {stageKey === "inicio" && (
+        <section className="section container" aria-labelledby="juega">
+          <h2 id="juega">Juega ahora: Press Start</h2>
+          <p className="section-lead">
+            Esta es la primera actividad de la fase en versión digital. Juega dos
+            o tres minutos y luego desmonta el juego con el marco MDA.
+          </p>
+          <RunnerGame />
+        </section>
+      )}
 
       <section className="section container" aria-labelledby="actividades">
         <h2 id="actividades">Actividades</h2>

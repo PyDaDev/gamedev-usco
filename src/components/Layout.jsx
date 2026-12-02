@@ -122,6 +122,18 @@ export function Footer() {
           Proyecto académico · Ingeniería de Software · Universidad
           Surcolombiana
         </p>
+        <p>
+          Autor: <strong>Daniel Ricardo Oyola Alvarez</strong>, ingeniero de
+          software ·{" "}
+          <a
+            href="https://github.com/PyDaDev/gamedev-usco"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Código en GitHub
+            <span className="sr-only"> (se abre en una pestaña nueva)</span>
+          </a>
+        </p>
         <p className="small">
           Hecho con React + Vite · Diseñado con criterios de accesibilidad
           (WCAG) y Diseño Universal para el Aprendizaje.
