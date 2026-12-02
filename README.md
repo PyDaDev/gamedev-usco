@@ -4,7 +4,7 @@ Sitio web educativo con la secuencia didáctica de la asignatura **Diseño y Des
 
 Proyecto desarrollado como producto del **Diplomado en Docencia Universitaria** (actividad: *Diseño de escenario innovador*).
 
-🔗 **Demo:** _agrega aquí la URL de Vercel_
+🔗 **Demo:** _https://gamedev-usco-ra84dt6ie-py-da-corp.vercel.app/#/_
 📦 **Repositorio:** [github.com/PyDaDev/gamedev-usco](https://github.com/PyDaDev/gamedev-usco)
 
 ---
